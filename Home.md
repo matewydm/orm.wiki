@@ -18,3 +18,8 @@ Trzeba zamieścić jakieś wzorce w projekcie więc piszcie co robicie albo jaki
 * Abstarct FActory - przy inicjalizacji jakiś głównych klas
 
 Ktoś ma pomył piszcie albo mnie poprwacie jak coś źle myśle
+
+* Konfiguracja bazy danych, zainstalowałem pg admin III, postgresql 9.6, postawiłem lokalnie na porcie 5432.
+Nazwa bazy danych: postgres
+User : postgres
+Hasło : dare
