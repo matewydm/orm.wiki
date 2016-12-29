@@ -23,3 +23,4 @@ Ktoś ma pomył piszcie albo mnie poprwacie jak coś źle myśle
 Nazwa bazy danych: postgres
 User : postgres
 Hasło : dare
+PostgreSQL : https://www.postgresql.org/download/windows/
